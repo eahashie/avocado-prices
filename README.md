@@ -26,6 +26,18 @@ I'm glad I plotted it first. For four weeks in fall 2017, sales are about three 
 
 The straight lines around December 2018 and late 2020 are just missing weeks.
 
+## How I'd run the test
+
+I'd take the eight Midsouth cities, pick four at random, and raise regular avocado prices by 10% there for 8 weeks. The other four stay the same. I'd stay away from the Super Bowl and Cinco de Mayo, and nobody gets a sale while it's running.
+
+Then I'd compare each city to its own 8 weeks before the test and see how much more sales dropped in the four that went up.
+
+With a 10% increase, you still make more money as long as sales drop by less than about 9%. I'd expect closer to 5% in the Midsouth. If that's what happens, I'd raise the price in more cities. If it's worse than 9%, I'd put the price back. Anywhere in between, I'd swap the two groups and run it again, because I wouldn't trust one test that close.
+
+I picked 8 weeks because sales in these cities drift apart by about 4 or 5% even when nobody changes anything, and waiting longer doesn't help much.
+
+I'd test organic the same way, but separately. If I change both prices at once, I won't know which one did what.
+
 ## Where I could be wrong
 
 Organic, mostly. If it gets popular everywhere at once, prices and sales go up together and my method falls apart. I think that's what happened, but I can't prove it.
