@@ -2,7 +2,7 @@
 
 Based on the results of the analysis, I'd say test it first. For regular and organic, but for different reasons.
 
-Regular avocados look like a good bet. If the price goes up 10%, I'd expect to sell about 5.5% fewer and still bring in about 4% more money. People complain about avocado prices and then buy them anyway. I'm pretty confident in that one, and I'd still try it in a few cities before touching every store, because it's a lot easier to test a price than to win back customers.
+Regular avocados (the charts and code call them conventional) look like a good bet. If the price goes up 10%, I'd expect to sell about 5.5% fewer and still bring in about 4% more money. People complain about avocado prices and then buy them anyway. I'm pretty confident in that one, and I'd still try it in a few cities before touching every store, because it's a lot easier to test a price than to win back customers.
 
 Organic is a different story. One method says raising the price loses money and the other says it makes money, so I don't know. A test is the only way I'd find out.
 
